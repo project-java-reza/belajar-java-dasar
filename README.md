@@ -1,4 +1,4 @@
-# 📌 Deskripsi Portfolio Belajar Java Fundamental
+# 📌 Deskripsi Belajar Java Fundamental
 
 Selama mengikuti pembelajaran di **Enigma Camp** dan **Bootcamp Digital 79** dengan fokus pada **Backend Engineer Java**, saya mendalami konsep dasar pemrograman Java sebagai fondasi untuk membangun aplikasi backend yang handal.
 
